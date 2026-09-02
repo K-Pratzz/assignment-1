@@ -1,0 +1,13 @@
+{
+  "name": "1",
+  "version": "1.0.0",
+  "description": "A collection of mini backend utilities built with **Node.js core modules only** (`process`, `http`, `fs`, `crypto`) — no external packages or frameworks.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
